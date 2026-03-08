@@ -1,0 +1,17 @@
+{
+  "name": "arcade-tetris",
+  "version": "1.0.0",
+  "description": "Modern Tetris web game with Google Ads placeholders.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "tetris",
+    "game",
+    "web",
+    "canvas"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
